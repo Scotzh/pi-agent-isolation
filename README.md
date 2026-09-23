@@ -162,4 +162,3 @@ npm run check
 ```
 
 The unit suite checks task/result contracts, path containment, environment filtering, agent-profile parsing, and Pi JSONL result extraction. A live end-to-end test additionally requires an installed and authenticated Pi CLI.
-
